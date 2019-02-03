@@ -19,5 +19,7 @@ Modulation depth of the LFO from 0% .. 20%. Set it to 0 to disable the LFO modul
 #### CHORUS_FREQUENCY
 LFO frequency from 0Hz .. 10Hz.
 #### CHORUS_INTENSITY
-Intensity of this chorus effect from 0% .. 100%. Set also the **CHORUS_FEEDBACK** parameter to 0 to disable it completely.
+Intensity of this chorus effect from 0% .. 100%. 
+
+To disable the chorus effect, set both, the **CHORUS_INTENSITY** and also the **CHORUS_FEEDBACK** parameter to 0.
 
